@@ -26,7 +26,7 @@ what information the app handles, why, and what happens to it. The app is publis
 
 <h2>The short version</h2>
 <ul>
-  <li>There are <strong>no accounts and no login</strong>. We never ask for your name, phone number or email.</li>
+  <li>There are <strong>no accounts and no login</strong>. We never ask for your name, phone number or email. Optional Plus subscriptions are paid through Google Play.</li>
   <li>There are <strong>no ads and no analytics or tracking tools</strong> in the app.</li>
   <li>We <strong>do not sell</strong> any information, and we do not share it with anyone except the
       Google services that do the translation and text-reading for us.</li>
@@ -75,6 +75,14 @@ what information the app handles, why, and what happens to it. The app is publis
       Clearing the app's data or reinstalling creates a new code.</td>
   </tr>
   <tr>
+    <td>Speak Easily Plus subscription (optional)</td>
+    <td>If you subscribe, payment is handled entirely by Google Play — we never see your card, UPI or bank
+      details. To turn Plus on, the app sends us the purchase token Google Play gives it; our server checks it
+      with Google and stores a scrambled (hashed) copy of the token with the subscription's expiry date and the
+      random install ID(s) it covers (at most 3). This is used only to provide Plus features and is deleted when
+      no longer needed. You can manage or cancel your subscription in Google Play → Payments &amp; subscriptions.</td>
+  </tr>
+  <tr>
     <td>Settings</td>
     <td>Your language choices and similar settings are stored only on your phone.</td>
   </tr>
@@ -104,6 +112,7 @@ the Google services is restricted to the app.</p>
   <li>Recent Study pages (text only, on your phone): deleted automatically after 7 days, at most 10 kept.</li>
   <li>Translation and explanation cache: kept so repeat requests are fast. Entries are not linked to any person or device.</li>
   <li>Daily usage counts per install ID: deleted automatically within a few days.</li>
+  <li>Plus subscription records (hashed purchase token, expiry, install IDs): kept while the subscription is active, so Plus keeps working.</li>
   <li>Data on your phone: removed when you clear the app's data or uninstall the app.</li>
 </ul>
 
